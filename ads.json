@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "ads_enabled": true,
+  "test_mode": true,
+  "max_ad_content_rating": "T",
+  "refresh_minutes": 10,
+
+  "android": {
+    "interstitial": "",
+    "rewarded": ""
+  },
+
+  "interstitial": {
+    "enabled": true,
+    "first_ad_after_seconds": 60,
+    "min_seconds_between": 60,
+    "max_per_session": 0
+  },
+
+  "clicks": {
+    "enabled": true,
+    "first_after": 10,
+    "every": 10
+  },
+
+  "gameplay": {
+    "enabled": true,
+    "every_seconds": 150,
+    "countdown_seconds": 5,
+    "wait_for_calm_seconds": 20,
+    "during_missions": false
+  },
+
+  "missions": {
+    "enabled": true,
+    "every": 2
+  },
+
+  "rewarded": {
+    "enabled": true,
+    "free_cash": true,
+    "free_cash_amount": 50000,
+    "double_mission": true,
+    "mission_multiplier": 2,
+    "nitro": true,
+    "nitro_seconds": 60,
+    "love_gift": true,
+    "cooldown_seconds": 30,
+    "max_per_day": 30
+  },
+
+  "daily": {
+    "enabled": true,
+    "ad_bonus": true,
+    "ad_multiplier": 2
+  },
+
+  "wheel": {
+    "enabled": true,
+    "free_spins_per_day": 1,
+    "ad_spins_per_day": 5
+  },
+
+  "shop": {
+    "enabled": true,
+    "start_cash": 500000,
+    "earn_percent": 100,
+    "price_percent": 100,
+    "discount_percent": 10,
+    "discount_ads": 5,
+    "test_drive_seconds": 180,
+    "free_upgrades_per_day": 3,
+    "business_max_hours": 0.5,
+    "business_ad_multiplier": 2,
+    "rush_multiplier": 2,
+    "rush_minutes": 10
+  },
+
+  "unlock": {
+    "cars_open": 1,
+    "cars_always_open": [],
+    "clothes_open": 1,
+    "maps_open": 4,
+    "map_price": 100000,
+    "map_ads": 3,
+    "missions_open": 1,
+    "businesses_open": 1
+  },
+
+  "meta": {
+    "app_id": "",
+    "client_token": ""
+  },
+
+  "tracking": {
+    "firebase_ad_revenue": false,
+    "meta_ad_revenue": true,
+    "level_events": true
+  }
+}
