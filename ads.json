@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "ads_enabled": true,
+  "ads_enabled": false,
   "test_mode": true,
   "max_ad_content_rating": "T",
   "refresh_minutes": 10,
